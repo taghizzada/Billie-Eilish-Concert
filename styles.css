@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #000000;
+  color: #e0e0e0;
+}
+.font-stylish {
+  font-family: "Noto Serif Display", serif;
+}
+.color-primary {
+  background-color: #99ff33;
+}
+.color-secondary {
+  background-color: #1a1a1a;
+}
+.text-accent {
+  color: #ffffff;
+}
+.bg-card {
+  background-color: #1a1a1a;
+}
+
+.hover-neon:hover {
+  background-color: #99ff33;
+  color: #000000;
+  box-shadow: 0 0 15px #99ff33, 0 0 25px #99ff33;
+}
+.border-color-primary {
+  border-color: #99ff33;
+}
+.text-color-primary {
+  color: #99ff33;
+}
+
+.aspect-w-16 {
+  --tw-aspect-w: 16;
+}
+.aspect-h-9 {
+  --tw-aspect-h: 9;
+}
+.aspect-w-16 .aspect-h-9 {
+  padding-bottom: calc(var(--tw-aspect-h) / var(--tw-aspect-w) * 100%);
+  position: relative;
+}
+.aspect-w-16 .aspect-h-9 iframe {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+#soundButton {
+  box-shadow: 0 0 10px #99ff33, 0 0 20px #99ff33, 0 0 30px #99ff33;
+  transition: all 0.2s ease-in-out;
+}
+#soundButton:hover {
+  box-shadow: 0 0 15px #ffffff, 0 0 25px #ffffff;
+}
